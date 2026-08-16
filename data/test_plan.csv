@@ -1,0 +1,11 @@
+test_case,test_name,risk_category,expected_priority
+TC01,Public S3 bucket,Data exposure,Critical
+TC02,S3 encryption missing,Data protection,High
+TC03,SSH open to the internet,Network exposure,Critical
+TC04,RDP open to the internet,Network exposure,Critical
+TC05,Excessive IAM permissions,Identity and access,High
+TC06,EBS encryption disabled,Data protection,High
+TC07,Public RDS database,Data exposure,Critical
+TC08,Weak CloudTrail configuration,Logging and monitoring,Medium
+TC09,KMS rotation disabled,Key management,Medium
+TC10,Multiple security problems,Multiple,Critical

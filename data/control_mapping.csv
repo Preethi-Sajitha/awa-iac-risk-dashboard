@@ -1,0 +1,9 @@
+risk_category,cis_area,csa_area,control_explanation
+Data exposure,Storage and database security,Data security,Remove public access and use restrictive access settings
+Data protection,Encryption and storage protection,Data security,Enable encryption for stored data
+Network exposure,Network security,Insecure configuration,Restrict inbound access to approved network addresses
+Identity and access,Identity and access management,Identity and access control,Apply least privilege permissions
+Logging and monitoring,Logging and monitoring,Limited visibility,Enable security logging and monitoring
+Key management,Cryptographic controls,Data protection,Enable secure key management and automatic key rotation
+Multiple,Several control areas,Several cloud threat areas,Review and correct each identified security problem
+Other,Manual review,Manual review,Review the Checkov guideline and apply an appropriate security control

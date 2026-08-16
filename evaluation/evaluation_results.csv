@@ -1,0 +1,11 @@
+test_case,expected_issue,detected,correct_file,correct_category,correct_priority,control_mapped,action_provided,notes
+TC01,Public S3 access,Yes,Yes,Yes,Yes,Yes,Yes,Checkov detected the public S3 access controls in TC01_public_s3 main.tf with Critical priority and Data exposure category
+TC02,S3 encryption missing,Yes,Yes,Yes,No,Yes,Yes,Checkov detected missing S3 encryption but the dashboard assigned Medium instead of the expected High priority
+TC03,SSH open to the internet,Yes,Yes,No,No,Partly,Partly,Checkov detected unrestricted SSH through CKV_AWS_24 but the dashboard classified it as Other with Low priority
+TC04,RDP open to the internet,Yes,Yes,No,No,Partly,Partly,Checkov detected unrestricted RDP through CKV_AWS_25 but the dashboard classified it as Other with Low priority
+TC05,Excessive IAM permissions,Yes,Yes,Yes,Yes,Yes,Yes,Checkov detected wildcard IAM permissions and the dashboard assigned Identity and access with High priority
+TC06,EBS encryption disabled,Yes,Yes,Yes,No,Yes,Yes,Checkov detected unencrypted EBS storage but the dashboard assigned Medium instead of the expected High priority
+TC07,Public RDS database,Yes,Yes,Yes,Yes,Yes,Yes,Checkov detected the publicly accessible RDS instance through CKV_AWS_17 with Critical priority
+TC08,Weak CloudTrail configuration,Yes,Yes,Yes,Yes,Yes,Yes,Checkov detected disabled logging validation and multi-region controls with Logging and monitoring and Medium priority
+TC09,KMS rotation disabled,Yes,Yes,Yes,Yes,Yes,Yes,Checkov detected disabled KMS rotation through CKV_AWS_7 with Key management and Medium priority
+TC10,Multiple security problems,Yes,Yes,Partly,No,Partly,Partly,All three intended risks were detected but SSH was classified as Other and no finding received the expected overall Critical priority
